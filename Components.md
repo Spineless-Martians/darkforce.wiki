@@ -14,7 +14,7 @@ Here is a high level breakdown of all components:
 ## Operator
 ```rust
 RustOperator(
-     task_id='python_1',
+     task_id='rust_1',
      rust_callable=|| println!("hello world!")
  )
 ```
