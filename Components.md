@@ -1,4 +1,4 @@
-# Here is a high level breakdown of all components
+Here is a high level breakdown of all components:
 
 * Webb based GUI
 * Scheduler
