@@ -10,3 +10,11 @@ Here is a high level breakdown of all components:
 * Collection of tasks
 * Dependencies
 * Dag run
+
+## Operator
+`
+RustOperator(
+            task_id='python_1',
+            rust_callable=|| println!("hello world!")
+    )
+`
