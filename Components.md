@@ -18,3 +18,9 @@ RustOperator(
      rust_callable=|| println!("hello world!")
  )
 ```
+
+## Dependencies
+``op1.set_downstream(op2)
+  op2.set_downstream(op3)
+  op3.set_upstream(op4)
+``
