@@ -13,6 +13,7 @@ Here is a high level breakdown of all components:
 * Dag run
 
 ## Operator
+Tells the task what to do. 
 ```rust
 RustOperator(
      task_id='rust_1',
