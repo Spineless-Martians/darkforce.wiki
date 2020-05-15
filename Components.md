@@ -31,4 +31,7 @@ op3.set_upstream(op4)
 ## Scheduler
 Schedules a DAG run or tasks instances. A task will only be run once in a DAG run unless cleared.
 If a task is cleared, the scheduler will reschedule the task and it will be run again.
-When clearing a task, all the downstream tasks should be cleared as well by default. 
+When clearing a task, all the downstream tasks should be cleared as well by default.
+
+## DAG monitor
+Watches DAG files and dynamically loads and schedules them.
