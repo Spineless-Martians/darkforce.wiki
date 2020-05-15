@@ -4,6 +4,7 @@ Here is a high level breakdown of all components:
 * Scheduler
 * DAG
 * Worker
+* File monitor
 
 ## DAG
 * Operator
