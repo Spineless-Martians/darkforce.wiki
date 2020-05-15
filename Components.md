@@ -2,5 +2,11 @@
 
 * Webb based GUI
 * Scheduler
-* DAG implementation
+* DAG
 * Worker
+
+## DAG
+* Operator
+* Collection of tasks
+* Dependencies
+* Dag run
